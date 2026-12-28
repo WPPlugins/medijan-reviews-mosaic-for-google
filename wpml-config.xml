@@ -1,0 +1,37 @@
+<wpml-config>
+  <gutenberg-blocks>
+    <gutenberg-block type="mjrm/google-reviews" translate="1">
+      <key name="ratingText" />
+      <key name="countText" />
+      <key name="sourceText" />
+      <key name="dateText" />
+      <key name="reviewText" />
+      <key name="mapsText" />
+      <key name="trademarkNotice" />
+      <key name="profileLinkLabel" />
+      <key name="profileUrl" type="link" />
+    </gutenberg-block>
+    <gutenberg-block type="mj/google-reviews" translate="1">
+      <key name="ratingText" />
+      <key name="countText" />
+      <key name="sourceText" />
+      <key name="dateText" />
+      <key name="reviewText" />
+      <key name="mapsText" />
+      <key name="trademarkNotice" />
+      <key name="profileLinkLabel" />
+      <key name="profileUrl" type="link" />
+    </gutenberg-block>
+    <gutenberg-block type="gbw/google-bewertungen" translate="1">
+      <key name="ratingText" />
+      <key name="countText" />
+      <key name="sourceText" />
+      <key name="dateText" />
+      <key name="reviewText" />
+      <key name="mapsText" />
+      <key name="trademarkNotice" />
+      <key name="profileLinkLabel" />
+      <key name="profileUrl" type="link" />
+    </gutenberg-block>
+  </gutenberg-blocks>
+</wpml-config>

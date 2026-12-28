@@ -1,0 +1,424 @@
+{
+  "apiVersion": 3,
+  "name": "mjrm/google-reviews",
+  "version": "4.23.2",
+  "title": "medijan Reviews Mosaic for Google",
+  "category": "widgets",
+  "icon": "star-filled",
+  "description": "Display local google review ratings",
+  "supports": {
+    "html": false
+  },
+  "editorScript": "mjrm-review-mosaic-block",
+  "attributes": {
+    "preset": {
+      "type": "string",
+      "default": "compact"
+    },
+    "order": {
+      "type": "array",
+      "default": [
+        "logo",
+        "stars",
+        "rating",
+        "count",
+        "source",
+        "date",
+        "review",
+        "maps"
+      ]
+    },
+    "hidden": {
+      "type": "array",
+      "default": []
+    },
+    "useManualRatings": {
+      "type": "boolean",
+      "default": false
+    },
+    "manualCount": {
+      "type": "string",
+      "default": ""
+    },
+    "manualRating": {
+      "type": "string",
+      "default": ""
+    },
+    "profileUrlInternal": {
+      "type": "boolean",
+      "default": false
+    },
+    "profileUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "profileLinkLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "profileLinkMode": {
+      "type": "string",
+      "default": ""
+    },
+    "logo": {
+      "type": "string",
+      "default": "global"
+    },
+    "flow": {
+      "type": "string",
+      "default": "row"
+    },
+    "cross": {
+      "type": "string",
+      "default": "center"
+    },
+    "justify": {
+      "type": "string",
+      "default": "flex-start"
+    },
+    "blockAlign": {
+      "type": "string",
+      "default": "left"
+    },
+    "textAlign": {
+      "type": "string",
+      "default": "left"
+    },
+    "fullWidth": {
+      "type": "boolean",
+      "default": false
+    },
+    "gap": {
+      "type": "number",
+      "default": 8
+    },
+    "logoSize": {
+      "type": "number",
+      "default": 32
+    },
+    "starSize": {
+      "type": "number",
+      "default": 18
+    },
+    "fontSize": {
+      "type": "number",
+      "default": 16
+    },
+    "mainTextColor": {
+      "type": "string",
+      "default": ""
+    },
+    "metaTextColor": {
+      "type": "string",
+      "default": ""
+    },
+    "starSymbol": {
+      "type": "string",
+      "default": ""
+    },
+    "starSvg": {
+      "type": "string",
+      "default": ""
+    },
+    "starColor": {
+      "type": "string",
+      "default": ""
+    },
+    "font": {
+      "type": "string",
+      "default": "theme"
+    },
+    "customFontFamily": {
+      "type": "string",
+      "default": ""
+    },
+    "ratingText": {
+      "type": "string",
+      "default": ""
+    },
+    "countText": {
+      "type": "string",
+      "default": ""
+    },
+    "sourceText": {
+      "type": "string",
+      "default": ""
+    },
+    "showTrademarkNotice": {
+      "type": "boolean"
+    },
+    "trademarkNotice": {
+      "type": "string",
+      "default": ""
+    },
+    "dateText": {
+      "type": "string",
+      "default": ""
+    },
+    "profileId": {
+      "type": "string",
+      "default": "0"
+    },
+    "layoutType": {
+      "type": "string",
+      "default": "flex"
+    },
+    "columns": {
+      "type": "number",
+      "default": 2
+    },
+    "wrap": {
+      "type": "string",
+      "default": "wrap"
+    },
+    "responsive": {
+      "type": "object",
+      "default": {}
+    },
+    "displayOverrideKeys": {
+      "type": "array",
+      "default": []
+    },
+    "editorViewport": {
+      "type": "string",
+      "default": ""
+    },
+    "badgeTemplate": {
+      "type": "string",
+      "default": ""
+    },
+    "badgeBackground": {
+      "type": "string",
+      "default": "transparent"
+    },
+    "borderColor": {
+      "type": "string",
+      "default": ""
+    },
+    "borderWidth": {
+      "type": "number",
+      "default": 0
+    },
+    "borderRadius": {
+      "type": "number",
+      "default": 8
+    },
+    "reviewText": {
+      "type": "string",
+      "default": ""
+    },
+    "mapsText": {
+      "type": "string",
+      "default": ""
+    },
+    "ratingSize": {
+      "type": "string",
+      "default": ""
+    },
+    "countSize": {
+      "type": "string",
+      "default": ""
+    },
+    "sourceSize": {
+      "type": "string",
+      "default": ""
+    },
+    "dateSize": {
+      "type": "string",
+      "default": ""
+    },
+    "reviewSize": {
+      "type": "string",
+      "default": ""
+    },
+    "trademarkSize": {
+      "type": "string",
+      "default": ""
+    },
+    "mapsSize": {
+      "type": "string",
+      "default": ""
+    },
+    "logoAlign": {
+      "type": "string",
+      "default": "left"
+    },
+    "logoMarginTop": {
+      "type": "number",
+      "default": 0
+    },
+    "logoMarginRight": {
+      "type": "number"
+    },
+    "logoMarginBottom": {
+      "type": "number"
+    },
+    "logoMarginLeft": {
+      "type": "number"
+    },
+    "starMarginTop": {
+      "type": "number",
+      "default": 0
+    },
+    "starMarginRight": {
+      "type": "number"
+    },
+    "starMarginBottom": {
+      "type": "number"
+    },
+    "starMarginLeft": {
+      "type": "number"
+    },
+    "uniformFontSize": {
+      "type": "boolean",
+      "default": false
+    },
+    "previewDate": {
+      "type": "string",
+      "default": ""
+    },
+    "previewMapsText": {
+      "type": "string",
+      "default": ""
+    },
+    "ratingColor": {
+      "type": "string",
+      "default": ""
+    },
+    "countColor": {
+      "type": "string",
+      "default": ""
+    },
+    "sourceColor": {
+      "type": "string",
+      "default": ""
+    },
+    "dateColor": {
+      "type": "string",
+      "default": ""
+    },
+    "reviewColor": {
+      "type": "string",
+      "default": ""
+    },
+    "trademarkColor": {
+      "type": "string",
+      "default": ""
+    },
+    "mapsColor": {
+      "type": "string",
+      "default": ""
+    },
+    "logoColor": {
+      "type": "string",
+      "default": ""
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": ""
+    },
+    "containerMargin": {
+      "type": "number"
+    },
+    "containerPadding": {
+      "type": "number"
+    },
+    "lineBreaks": {
+      "type": "array",
+      "default": []
+    },
+    "containerMarginTop": {
+      "type": "number"
+    },
+    "containerMarginRight": {
+      "type": "number"
+    },
+    "containerMarginBottom": {
+      "type": "number"
+    },
+    "containerMarginLeft": {
+      "type": "number"
+    },
+    "containerPaddingTop": {
+      "type": "number"
+    },
+    "containerPaddingRight": {
+      "type": "number"
+    },
+    "containerPaddingBottom": {
+      "type": "number"
+    },
+    "containerPaddingLeft": {
+      "type": "number"
+    },
+    "ratingLineHeight": {
+      "type": "string"
+    },
+    "ratingBold": {
+      "type": "boolean"
+    },
+    "ratingItalic": {
+      "type": "boolean"
+    },
+    "countLineHeight": {
+      "type": "string"
+    },
+    "countBold": {
+      "type": "boolean"
+    },
+    "countItalic": {
+      "type": "boolean"
+    },
+    "sourceLineHeight": {
+      "type": "string"
+    },
+    "sourceBold": {
+      "type": "boolean"
+    },
+    "sourceItalic": {
+      "type": "boolean"
+    },
+    "dateLineHeight": {
+      "type": "string"
+    },
+    "dateBold": {
+      "type": "boolean"
+    },
+    "dateItalic": {
+      "type": "boolean"
+    },
+    "reviewLineHeight": {
+      "type": "string"
+    },
+    "reviewBold": {
+      "type": "boolean"
+    },
+    "reviewItalic": {
+      "type": "boolean"
+    },
+    "trademarkLineHeight": {
+      "type": "string"
+    },
+    "trademarkBold": {
+      "type": "boolean"
+    },
+    "trademarkItalic": {
+      "type": "boolean"
+    },
+    "mapsLineHeight": {
+      "type": "string"
+    },
+    "mapsBold": {
+      "type": "boolean"
+    },
+    "mapsItalic": {
+      "type": "boolean"
+    },
+    "keepPartsTogether": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "textdomain": "medijan-reviews-mosaic-for-google",
+  "editorStyle": "mjrm-review-mosaic-editor"
+}

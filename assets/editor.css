@@ -1,0 +1,35 @@
+.mj-editor-control{margin:0 0 18px}
+.mj-editor-label,.mj-editor-order{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.mj-editor-label{font-weight:500;margin-bottom:5px}
+.mj-device-buttons,.mj-segments{display:flex;align-items:center}
+.mj-device-buttons{gap:2px;flex:none}
+.mj-device-buttons .components-button{justify-content:center;padding:0;min-width:26px;width:26px;height:26px;color:#50575e;background:transparent;border-radius:50%}
+.mj-device-buttons .components-button[aria-pressed="true"]{color:#17497e;background:#e8f1ff}
+.mj-device-buttons .components-button .dashicon{font-size:14px;width:14px;height:14px;line-height:1}
+.mj-editor-order>.components-base-control{min-width:0}
+.mj-order-actions{display:inline-flex;flex:0 0 auto;flex-wrap:nowrap;align-items:center}
+.mj-order-actions .components-button{min-width:28px;min-height:28px;padding:3px;justify-content:center}
+.mj-segments{border:1px solid #c3c4c7;border-radius:5px;overflow:hidden}
+.mj-segments .components-button{min-width:0;flex:1;justify-content:center;border-radius:0;font-weight:500}
+.mj-segments .components-button+.components-button{border-inline-start:1px solid #dcdcde}
+.mj-segments .components-button[aria-pressed="true"]{background:#e8f1ff;color:#17497e}
+.mj-editor-help{margin:6px 0;color:#50575e}
+.mj-editor-preview-tablet,.mj-editor-preview-mobile{margin-inline:0}
+.mj-editor-preview-tablet{max-width:768px}
+.mj-editor-preview-mobile{max-width:390px}
+.mj-icon-segments .components-button .dashicon{font-size:20px;width:20px;height:20px;line-height:1}
+
+.mj-editor-text-layout{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.mj-editor-text-layout .components-base-control{min-width:65px;flex:1}
+
+.mj-editor-spacing fieldset,.mj-editor-element-layout{min-inline-size:0;margin:0 0 14px;padding:0;border:0}
+.mj-spacing-fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.mj-spacing-fields .components-base-control,.mj-editor-measurement-inputs .components-base-control{min-width:0;margin:0}
+.mj-spacing-fields input,.mj-editor-measurement-inputs input,.mj-editor-measurement-inputs select{min-width:0;width:100%;padding-inline-start:5px}
+.mj-spacing-fields label{font-size:10px;overflow-wrap:anywhere}
+.mj-editor-format-device{margin-bottom:10px}
+.mj-editor-element-layout legend{font-weight:600;margin-bottom:4px;overflow-wrap:anywhere}
+.mj-editor-text-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:6px}
+.mj-field-caption{display:block;font-size:10px;margin-bottom:3px}
+.mj-editor-measurement-inputs{display:grid;grid-template-columns:minmax(0,1fr) minmax(52px,1fr);gap:3px}
+.mj-editor-format-actions{grid-column:1/-1;display:flex;gap:4px;align-items:center}
